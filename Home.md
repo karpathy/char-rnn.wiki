@@ -1,1 +1,1 @@
-Welcome to the char-rnn wiki!
+Char-RNN is a lightweight Lua neural network.
