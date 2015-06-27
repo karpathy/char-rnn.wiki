@@ -52,7 +52,7 @@ only a single core of a multicore system is being heavily used
 
 - 
 
-##`cuda runtime error (2) : out of memory`
+###`cuda runtime error (2) : out of memory`
 **symptoms**
 
 `train.lua` crashes early on, with the aforementioned error
