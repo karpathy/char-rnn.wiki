@@ -52,3 +52,14 @@ only a single core of a multicore system is being heavily used
 
 - 
 
+##`cuda runtime error (2) : out of memory`
+**symptoms**
+
+`train.lua` crashes early on, with the aforementioned error
+
+**solutions**
+
+- lower `num_layers` parameter, which defaults to 2 if omitted
+- lower `rnn_size` parameter, which defaults to 128 if omitted
+- lower `batch_size` parameter, which defaults to 50 if omitted
+- Linux and some Windows users can take advantage of `nvidia-smi` to view available memory in the GPU
