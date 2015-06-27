@@ -2,6 +2,8 @@
 
 Before reading any of these, do a `git pull` and see if it fixed your issue.
 
+***
+
 
 
 ###Cannot Load Checkpoint or Sample Data
@@ -40,3 +42,13 @@ only a single core of a multicore system is being heavily used
 **solutions**
 
 - compile OpenBLAS with multithreading support, and compile and link Torch against it.
+
+###`loss is exploding, aborting.`
+**symptoms**
+
+`train_loss` value slowly decreases then suddenly increases to a much higher value
+
+**solutions**
+
+- 
+
