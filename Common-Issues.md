@@ -20,6 +20,8 @@ luajit failing with `cannot open mode r`, similar to issue [#46](https://github.
 
 luajit failing with `bad argument #1 to 'size'`, similar to issue [#44](https://github.com/karpathy/char-rnn/issues/44)
 
+luajit failing with `bad argument #1 to '?' (empty tensor at /`...`/torch/generic/Tensor.c:851)`
+
 **solutions**
 - if you specified primetext, verify that each character has already been seen in the training set
 
