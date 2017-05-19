@@ -1,4 +1,4 @@
-##This is an active project.  
+## This is an active project.  
 
 Before reading any of these, do a `git pull` and see if it fixed your issue.
 
@@ -6,7 +6,7 @@ Before reading any of these, do a `git pull` and see if it fixed your issue.
 
 
 
-###Cannot Load Checkpoint or Sample Data
+### Cannot Load Checkpoint or Sample Data
 **symptoms**
 
 luajit failing with `cannot open mode r`, similar to issue [#46](https://github.com/karpathy/char-rnn/issues/46)
@@ -26,7 +26,7 @@ luajit failing with `bad argument #1 to '?' (empty tensor at /`...`/torch/generi
 - if you specified primetext, verify that each character has already been seen in the training set
 
 
-###Fails to start, claiming cunn/cutorch package not found
+### Fails to start, claiming cunn/cutorch package not found
 **symptoms**
 
 cunn/cutorch package not found
@@ -36,7 +36,7 @@ cunn/cutorch package not found
 - install cunn or cutorch package with `luarocks install cunn` or `luarocks install cutorch`
 - execute the command as root with `sudo`
 
-###CPU training executes with only one thread
+### CPU training executes with only one thread
 **symptoms**
 
 only a single core of a multicore system is being heavily used
@@ -45,7 +45,7 @@ only a single core of a multicore system is being heavily used
 
 - compile OpenBLAS with multithreading support, and compile and link Torch against it.
 
-###`loss is exploding, aborting.`
+### `loss is exploding, aborting.`
 **symptoms**
 
 `train_loss` value slowly decreases then suddenly increases to a much higher value
@@ -54,7 +54,7 @@ only a single core of a multicore system is being heavily used
 
 - 
 
-###`cuda runtime error (2) : out of memory`
+### `cuda runtime error (2) : out of memory`
 **symptoms**
 
 `train.lua` crashes early on, with the aforementioned error
